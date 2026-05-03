@@ -1,0 +1,15 @@
+HW6 Machine Learning Summary
+============================
+
+Feature rows: 225069
+Relevant labels: 1612
+Non-relevant labels: 223457
+Output run rows: 225069
+Mean predicted score: 0.00716196
+
+Average fold coefficients:
+TF-IDF: 0.04590332
+Okapi TF: -0.01199912
+BM25: -0.01530272
+Laplace: 0.00542292
+Jelinek-Mercer: 0.00169480
